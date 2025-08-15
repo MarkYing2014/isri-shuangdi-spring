@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary colors */
+  --primary-navy: #0A1D3A;
+  --accent-blue: #1F4C8F;
+  --action-blue: #0A5BD3;
+  --success-green: #4FA833;
+  
+  /* Text colors */
+  --text: #111827;
+  --subtext: #4B5563;
+  
+  /* UI colors */
+  --line: #E5E7EB;
+  --card-bg: #FFFFFF;
+  --section-bg: #F8FAFC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-white text-text;
+    font-size: 16px;
+    line-height: 1.75; /* 28px line height */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-montserrat font-bold tracking-tight;
+  }
+  
+  h1 {
+    @apply text-headline-1 text-primary-navy;
+  }
+  
+  h2 {
+    @apply text-3xl mb-4 text-primary-navy;
+  }
+  
+  h3 {
+    @apply text-2xl mb-3 text-primary-navy;
+  }
+  
+  p {
+    @apply mb-4;
+  }
+  
+  .section-title {
+    @apply uppercase text-sm font-bold tracking-wider text-accent-blue mb-2;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-action-blue text-white px-6 py-3 rounded font-medium hover:bg-accent-blue transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-accent-blue border border-accent-blue px-6 py-3 rounded font-medium hover:bg-section-bg transition-colors;
+  }
+  
+  .card {
+    @apply bg-card-bg p-6 rounded-lg shadow-sm border border-line;
+  }
+}
